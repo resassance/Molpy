@@ -14,7 +14,7 @@
 [![Prerelease](https://img.shields.io/badge/release-v0.1.0--alpha.18-D97706?style=flat-square)](https://github.com/resassance/Molpy/releases/tag/v0.1.0-alpha.18)
 [![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-546E7A?style=flat-square)](LICENSE)
 
-**[Download APK](https://github.com/resassance/Molpy/releases/download/v0.1.0-alpha.18/Molpy-v0.1.0-alpha.18-debug.apk)** · [Release page](https://github.com/resassance/Molpy/releases/tag/v0.1.0-alpha.18) · [Report an issue](https://github.com/resassance/Molpy/issues)
+**[Download test APK (alpha, debug)](https://github.com/resassance/Molpy/releases/download/v0.1.0-alpha.18/Molpy-v0.1.0-alpha.18-debug.apk)** · [Release page](https://github.com/resassance/Molpy/releases/tag/v0.1.0-alpha.18) · [Report an issue](https://github.com/resassance/Molpy/issues)
 
 ## Contents
 
